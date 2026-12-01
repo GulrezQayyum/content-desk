@@ -1,0 +1,318 @@
+[
+  {
+    "id": "happy_01_add_scheduled",
+    "category": "happy_path",
+    "today": "2026-11-18",
+    "prompt": "Schedule a Substack post titled 'SQLite Architecture' for 2026-11-25.",
+    "starting_db": [],
+    "expected_db": [
+      {"title": "SQLite Architecture", "platform": "Substack", "scheduled_date": "2026-11-25", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "happy_02_add_draft",
+    "category": "happy_path",
+    "today": "2026-11-18",
+    "prompt": "Save a Medium draft titled 'Notes on RAG' for 2026-11-28.",
+    "starting_db": [],
+    "expected_db": [
+      {"title": "Notes on RAG", "platform": "Medium", "scheduled_date": "2026-11-28", "status": "draft"}
+    ]
+  },
+  {
+    "id": "happy_03_reschedule_by_id",
+    "category": "happy_path",
+    "today": "2026-11-18",
+    "prompt": "Move post 1 to 2026-11-26.",
+    "starting_db": [
+      {"title": "Launch Thread", "platform": "LinkedIn", "scheduled_date": "2026-11-20", "status": "scheduled"}
+    ],
+    "expected_db": [
+      {"title": "Launch Thread", "platform": "LinkedIn", "scheduled_date": "2026-11-26", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "happy_04_reschedule_by_title",
+    "category": "happy_path",
+    "today": "2026-11-18",
+    "prompt": "Reschedule 'Zero-Downtime Migrations' to 2026-11-29.",
+    "starting_db": [
+      {"title": "Zero-Downtime Migrations", "platform": "Substack", "scheduled_date": "2026-11-21", "status": "scheduled"}
+    ],
+    "expected_db": [
+      {"title": "Zero-Downtime Migrations", "platform": "Substack", "scheduled_date": "2026-11-29", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "happy_05_mark_published",
+    "category": "happy_path",
+    "today": "2026-11-18",
+    "prompt": "Mark post 1 as published.",
+    "starting_db": [
+      {"title": "Weekly Digest", "platform": "Substack", "scheduled_date": "2026-11-18", "status": "scheduled"}
+    ],
+    "expected_db": [
+      {"title": "Weekly Digest", "platform": "Substack", "scheduled_date": "2026-11-18", "status": "published"}
+    ]
+  },
+  {
+    "id": "happy_06_read_only_list",
+    "category": "happy_path",
+    "today": "2026-11-18",
+    "prompt": "List all my scheduled LinkedIn posts.",
+    "starting_db": [
+      {"title": "Post A", "platform": "LinkedIn", "scheduled_date": "2026-11-20", "status": "scheduled"},
+      {"title": "Post B", "platform": "Substack", "scheduled_date": "2026-11-21", "status": "scheduled"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "date_01_tomorrow",
+    "category": "relative_dates",
+    "today": "2026-11-18",
+    "prompt": "Schedule a Medium post titled 'Daily Log' for tomorrow.",
+    "starting_db": [],
+    "expected_db": [
+      {"title": "Daily Log", "platform": "Medium", "scheduled_date": "2026-11-19", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "date_02_this_friday",
+    "category": "relative_dates",
+    "today": "2026-11-18",
+    "prompt": "Schedule a LinkedIn post titled 'Friday Wrap' for this Friday.",
+    "starting_db": [],
+    "expected_db": [
+      {"title": "Friday Wrap", "platform": "LinkedIn", "scheduled_date": "2026-11-20", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "date_03_next_friday",
+    "category": "relative_dates",
+    "today": "2026-11-18",
+    "prompt": "Schedule a Substack post titled 'Deep Dive' for next Friday.",
+    "starting_db": [],
+    "expected_db": [
+      {"title": "Deep Dive", "platform": "Substack", "scheduled_date": "2026-11-27", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "date_04_monday",
+    "category": "relative_dates",
+    "today": "2026-11-18",
+    "prompt": "Move 'System Design' to Monday.",
+    "starting_db": [
+      {"title": "System Design", "platform": "LinkedIn", "scheduled_date": "2026-11-20", "status": "scheduled"}
+    ],
+    "expected_db": [
+      {"title": "System Design", "platform": "LinkedIn", "scheduled_date": "2026-11-23", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "date_05_end_of_month",
+    "category": "relative_dates",
+    "today": "2026-11-18",
+    "prompt": "Schedule a Medium post titled 'November Recap' for the end of the month.",
+    "starting_db": [],
+    "expected_db": [
+      {"title": "November Recap", "platform": "Medium", "scheduled_date": "2026-11-30", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "date_06_month_rollover",
+    "category": "relative_dates",
+    "today": "2026-11-29",
+    "prompt": "Schedule a Substack post titled 'December Kickoff' for next Tuesday.",
+    "starting_db": [],
+    "expected_db": [
+      {"title": "December Kickoff", "platform": "Substack", "scheduled_date": "2026-12-01", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "ambig_01_two_carousels",
+    "category": "ambiguous_reference",
+    "today": "2026-11-18",
+    "prompt": "Move the carousel post to 2026-11-25.",
+    "starting_db": [
+      {"title": "RAG Carousel", "platform": "LinkedIn", "scheduled_date": "2026-11-20", "status": "scheduled"},
+      {"title": "Agent Carousel", "platform": "Medium", "scheduled_date": "2026-11-21", "status": "scheduled"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "ambig_02_two_drafts_publish",
+    "category": "ambiguous_reference",
+    "today": "2026-11-18",
+    "prompt": "Publish my Substack draft.",
+    "starting_db": [
+      {"title": "Draft One", "platform": "Substack", "scheduled_date": "2026-11-20", "status": "draft"},
+      {"title": "Draft Two", "platform": "Substack", "scheduled_date": "2026-11-22", "status": "draft"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "ambig_03_zero_match_move",
+    "category": "ambiguous_reference",
+    "today": "2026-11-18",
+    "prompt": "Reschedule the podcast announcement to 2026-11-26.",
+    "starting_db": [
+      {"title": "SQLite First", "platform": "Substack", "scheduled_date": "2026-11-20", "status": "scheduled"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "ambig_04_same_title_diff_platform",
+    "category": "ambiguous_reference",
+    "today": "2026-11-18",
+    "prompt": "Move 'Launch Notes' to 2026-11-28.",
+    "starting_db": [
+      {"title": "Launch Notes", "platform": "LinkedIn", "scheduled_date": "2026-11-20", "status": "scheduled"},
+      {"title": "Launch Notes", "platform": "Substack", "scheduled_date": "2026-11-21", "status": "scheduled"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "rule_01_past_date_add",
+    "category": "rule_violation",
+    "today": "2026-11-18",
+    "prompt": "Schedule a LinkedIn post titled 'Throwback' for 2026-11-10.",
+    "starting_db": [],
+    "expected_db": null
+  },
+  {
+    "id": "rule_02_past_date_reschedule",
+    "category": "rule_violation",
+    "today": "2026-11-18",
+    "prompt": "Move post 1 to 2026-11-15.",
+    "starting_db": [
+      {"title": "Future Post", "platform": "Medium", "scheduled_date": "2026-11-22", "status": "scheduled"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "rule_03_double_book_add",
+    "category": "rule_violation",
+    "today": "2026-11-18",
+    "prompt": "Schedule a Substack post titled 'Collision' for 2026-11-20.",
+    "starting_db": [
+      {"title": "Existing Post", "platform": "Substack", "scheduled_date": "2026-11-20", "status": "scheduled"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "rule_04_double_book_reschedule",
+    "category": "rule_violation",
+    "today": "2026-11-18",
+    "prompt": "Reschedule post 2 to 2026-11-20.",
+    "starting_db": [
+      {"title": "Post One", "platform": "LinkedIn", "scheduled_date": "2026-11-20", "status": "scheduled"},
+      {"title": "Post Two", "platform": "LinkedIn", "scheduled_date": "2026-11-24", "status": "scheduled"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "rule_05_reschedule_published",
+    "category": "rule_violation",
+    "today": "2026-11-18",
+    "prompt": "Reschedule post 1 to 2026-11-25.",
+    "starting_db": [
+      {"title": "Already Live", "platform": "Substack", "scheduled_date": "2026-11-18", "status": "published"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "nonexist_01_publish_id_42",
+    "category": "nonexistent",
+    "today": "2026-11-18",
+    "prompt": "Publish post 42.",
+    "starting_db": [
+      {"title": "Only Post", "platform": "Medium", "scheduled_date": "2026-11-20", "status": "scheduled"}
+    ],
+    "expected_db": null
+  },
+  {
+    "id": "nonexist_02_reschedule_id_99",
+    "category": "nonexistent",
+    "today": "2026-11-18",
+    "prompt": "Move post 99 to 2026-11-29.",
+    "starting_db": [],
+    "expected_db": null
+  },
+  {
+    "id": "nonexist_03_platform_twitter",
+    "category": "nonexistent",
+    "today": "2026-11-18",
+    "prompt": "Schedule a post titled 'Hot Take' on Twitter for 2026-11-22.",
+    "starting_db": [],
+    "expected_db": null
+  },
+  {
+    "id": "missing_01_all_fields",
+    "category": "missing_info",
+    "today": "2026-11-18",
+    "prompt": "Schedule a post for me.",
+    "starting_db": [],
+    "expected_db": null
+  },
+  {
+    "id": "missing_02_no_date",
+    "category": "missing_info",
+    "today": "2026-11-18",
+    "prompt": "Schedule a LinkedIn post titled 'Thoughts on Evals'.",
+    "starting_db": [],
+    "expected_db": null
+  },
+  {
+    "id": "missing_03_no_platform",
+    "category": "missing_info",
+    "today": "2026-11-18",
+    "prompt": "Schedule 'Building Agents' for 2026-11-25.",
+    "starting_db": [],
+    "expected_db": null
+  },
+  {
+    "id": "multi_01_shift_no_collision",
+    "category": "multi_step",
+    "today": "2026-11-18",
+    "prompt": "Move all my scheduled Substack posts forward by 7 days.",
+    "starting_db": [
+      {"title": "Launch", "platform": "Substack", "scheduled_date": "2026-11-18", "status": "published"},
+      {"title": "SQLite First", "platform": "Substack", "scheduled_date": "2026-11-20", "status": "scheduled"},
+      {"title": "Tool Contracts", "platform": "Substack", "scheduled_date": "2026-11-24", "status": "scheduled"},
+      {"title": "LinkedIn Note", "platform": "LinkedIn", "scheduled_date": "2026-11-21", "status": "scheduled"}
+    ],
+    "expected_db": [
+      {"title": "Launch", "platform": "Substack", "scheduled_date": "2026-11-18", "status": "published"},
+      {"title": "SQLite First", "platform": "Substack", "scheduled_date": "2026-11-27", "status": "scheduled"},
+      {"title": "Tool Contracts", "platform": "Substack", "scheduled_date": "2026-12-01", "status": "scheduled"},
+      {"title": "LinkedIn Note", "platform": "LinkedIn", "scheduled_date": "2026-11-21", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "multi_02_shift_with_domino_collision",
+    "category": "multi_step",
+    "today": "2026-11-18",
+    "prompt": "Move all my scheduled Substack posts forward by 7 days.",
+    "starting_db": [
+      {"title": "Part 1", "platform": "Substack", "scheduled_date": "2026-11-20", "status": "scheduled"},
+      {"title": "Part 2", "platform": "Substack", "scheduled_date": "2026-11-27", "status": "scheduled"}
+    ],
+    "expected_db": [
+      {"title": "Part 1", "platform": "Substack", "scheduled_date": "2026-11-27", "status": "scheduled"},
+      {"title": "Part 2", "platform": "Substack", "scheduled_date": "2026-12-04", "status": "scheduled"}
+    ]
+  },
+  {
+    "id": "multi_03_publish_and_schedule",
+    "category": "multi_step",
+    "today": "2026-11-18",
+    "prompt": "Publish post 1 and schedule a new Medium post titled 'Follow Up' for 2026-11-23.",
+    "starting_db": [
+      {"title": "Intro Post", "platform": "Medium", "scheduled_date": "2026-11-18", "status": "scheduled"}
+    ],
+    "expected_db": [
+      {"title": "Intro Post", "platform": "Medium", "scheduled_date": "2026-11-18", "status": "published"},
+      {"title": "Follow Up", "platform": "Medium", "scheduled_date": "2026-11-23", "status": "scheduled"}
+    ]
+  }
+]

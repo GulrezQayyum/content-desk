@@ -19,19 +19,25 @@ SCHEMA: dict[str, Any] = {
         "parameters": {
             "type": "object",
             "properties": {
-                "title": {"type": "string", "description": "Headline or working title of the post."},
-                "platform": {"type": "string", "enum": list(ALLOWED_PLATFORMS)},
-                "scheduled_date": {"type": "string", "description": "Target date in YYYY-MM-DD format."},
-                "status": {
+                "title": {
                     "type": "string",
-                    "enum": list(ALLOWED_STATUSES),
-                    "default": "scheduled",
+                    "description": "Headline or working title of the post.",
+                },
+                "platform": {"type": "string", "enum": list(ALLOWED_PLATFORMS)},
+                "scheduled_date": {
+                    "type": "string",
+                    "description": "Target date in YYYY-MM-DD format.",
+                },
+                "status": {
+                    "type": ["string", "null"],
+                    "enum": [*ALLOWED_STATUSES, None],
                 },
             },
             "required": ["title", "platform", "scheduled_date"],
         },
     },
 }
+
 
 def validate(
     title: str,

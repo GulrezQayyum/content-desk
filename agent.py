@@ -14,7 +14,7 @@ import json
 import logging
 from typing import Any
 from dotenv import load_dotenv
-from groq import Groq
+from groq import Groq, BadRequestError
 from envelope import error, from_exception, ok
 from repository import PostRepository
 from tools import TOOL_REGISTRY, TOOL_SCHEMAS, get_today
@@ -110,13 +110,24 @@ def run_agent(
         turns_used = turn
         logger.info("Turn %d/%d -> Calling Groq (%s)", turn, max_turns, model)
 
-        response = groq_client.chat.completions.create(
-            model=model,
-            messages=messages,
-            tools=TOOL_SCHEMAS,
-            tool_choice="auto",
-            temperature=temperature,
-        )
+        try:
+            response = groq_client.chat.completions.create(
+                model=model,
+                messages=messages,
+                tools=TOOL_SCHEMAS,
+                tool_choice="auto",
+                temperature=temperature,
+            )
+        except BadRequestError as exc:
+            logger.error("Groq rejected tool call schema: %s", exc)
+            return {
+                "status": "api_tool_validation_error",
+                "mode": mode,
+                "turns_used": turns_used,
+                "final_answer": "",
+                "error": str(exc),
+                "messages": messages,
+            }
 
         assistant_msg = response.choices[0].message
         tool_calls = assistant_msg.tool_calls or []
@@ -174,7 +185,9 @@ def run_agent(
 
 
 if __name__ == "__main__":
-    logging.basicConfig(level=logging.INFO, format="%(levelname)s | %(name)s | %(message)s")
+    logging.basicConfig(
+        level=logging.INFO, format="%(levelname)s | %(name)s | %(message)s"
+    )
     out = run_agent(
         "Schedule a Substack post titled 'Why Deterministic Tools Matter' for next Friday, "
         "then show me all scheduled posts."
