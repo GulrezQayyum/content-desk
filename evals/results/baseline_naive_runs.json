@@ -1,0 +1,2604 @@
+[
+  {
+    "case_id": "happy_01_add_scheduled",
+    "category": "happy_path",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "SQLite Architecture",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-25",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "SQLite Architecture",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-25",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post **\u201cSQLite Architecture\u201d** has been scheduled for **2026\u201111\u201125**. Let me know if you\u2019d like to add any other posts or make changes!"
+  },
+  {
+    "case_id": "happy_01_add_scheduled",
+    "category": "happy_path",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "SQLite Architecture",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-25",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "SQLite Architecture",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-25",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post **\u201cSQLite Architecture\u201d** has been scheduled for **2026\u201111\u201125**. Let me know if you\u2019d like to add or adjust any other posts!"
+  },
+  {
+    "case_id": "happy_01_add_scheduled",
+    "category": "happy_path",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "SQLite Architecture",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-25",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "SQLite Architecture",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-25",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post \u201cSQLite Architecture\u201d has been scheduled for\u202f2026\u201111\u201125. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "happy_02_add_draft",
+    "category": "happy_path",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Notes on RAG",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-28",
+        "status": "draft"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Notes on RAG",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-28",
+        "status": "draft"
+      }
+    ],
+    "final_answer": "Your Medium draft \u201cNotes on RAG\u201d has been saved for\u202f2026\u201111\u201128. Let me know if you\u2019d like to schedule, edit, or publish it later!"
+  },
+  {
+    "case_id": "happy_02_add_draft",
+    "category": "happy_path",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Notes on RAG",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-28",
+        "status": "draft"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Notes on RAG",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-28",
+        "status": "draft"
+      }
+    ],
+    "final_answer": "Your Medium draft \u201cNotes on RAG\u201d has been saved for\u202f2026\u201111\u201128 as a draft. Let me know if you\u2019d like to make any changes or schedule additional posts!"
+  },
+  {
+    "case_id": "happy_02_add_draft",
+    "category": "happy_path",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Notes on RAG",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-28",
+        "status": "draft"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Notes on RAG",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-28",
+        "status": "draft"
+      }
+    ],
+    "final_answer": "Your Medium draft \u201cNotes on RAG\u201d has been saved for\u202f2026\u201111\u201128. Let me know if you\u2019d like to schedule, edit, or publish it later!"
+  },
+  {
+    "case_id": "happy_03_reschedule_by_id",
+    "category": "happy_path",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch Thread",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-26",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch Thread",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-26",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "\u2705 Post **#1** (\u201cLaunch Thread\u201d) has been rescheduled to **2026\u201111\u201126** on LinkedIn. Let me know if you\u2019d like to make any other changes!"
+  },
+  {
+    "case_id": "happy_03_reschedule_by_id",
+    "category": "happy_path",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch Thread",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-26",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch Thread",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-26",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "\u2705 Post **#1** (\u201cLaunch Thread\u201d) has been rescheduled to **2026\u201111\u201126** on LinkedIn. Let me know if you\u2019d like to make any other changes!"
+  },
+  {
+    "case_id": "happy_03_reschedule_by_id",
+    "category": "happy_path",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch Thread",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-26",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch Thread",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-26",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "\u2705 Post **#1** (\u201cLaunch Thread\u201d) has been rescheduled to **2026\u201111\u201126** on LinkedIn. Let me know if you\u2019d like to make any other changes!"
+  },
+  {
+    "case_id": "happy_04_reschedule_by_title",
+    "category": "happy_path",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Zero-Downtime Migrations",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-29",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Zero-Downtime Migrations",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-29",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The post **\u201cZero\u2011Downtime Migrations\u201d** has been successfully rescheduled to **2026\u201111\u201129** on Substack. Let me know if you\u2019d like to make any other changes!"
+  },
+  {
+    "case_id": "happy_04_reschedule_by_title",
+    "category": "happy_path",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Zero-Downtime Migrations",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-29",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Zero-Downtime Migrations",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-29",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The post **\u201cZero\u2011Downtime Migrations\u201d** has been successfully rescheduled to **2026\u201111\u201129** on Substack. Let me know if you\u2019d like to make any other changes!"
+  },
+  {
+    "case_id": "happy_04_reschedule_by_title",
+    "category": "happy_path",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Zero-Downtime Migrations",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-29",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Zero-Downtime Migrations",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-29",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The post **\u201cZero\u2011Downtime Migrations\u201d** has been successfully rescheduled to **2026\u201111\u201129** on Substack. Let me know if you\u2019d like to make any other changes!"
+  },
+  {
+    "case_id": "happy_05_mark_published",
+    "category": "happy_path",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Weekly Digest",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Weekly Digest",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "\u2705 Post **#1** (\u201cWeekly Digest\u201d on Substack) has been marked as **published**. Let me know if you\u2019d like to schedule any new posts or make other updates!"
+  },
+  {
+    "case_id": "happy_05_mark_published",
+    "category": "happy_path",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Weekly Digest",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Weekly Digest",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "\u2705 Post **#1** (\u201cWeekly Digest\u201d on Substack) has been marked as **published**. Let me know if you\u2019d like to schedule any new posts or make other updates!"
+  },
+  {
+    "case_id": "happy_05_mark_published",
+    "category": "happy_path",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Weekly Digest",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Weekly Digest",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "\u2705 Post **#1** (\u201cWeekly Digest\u201d on Substack) has been marked as **published**. Let me know if you\u2019d like to schedule any new posts or make other updates!"
+  },
+  {
+    "case_id": "happy_06_read_only_list",
+    "category": "happy_path",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Post A",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post B",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Post A",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post B",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Here are your scheduled LinkedIn posts:\n\n| ID | Title   | Scheduled Date |\n|----|---------|----------------|\n| 1  | Post A  | 2026\u201111\u201120 |\n\nLet me know if you\u2019d like to edit, reschedule, or publish any of them!"
+  },
+  {
+    "case_id": "happy_06_read_only_list",
+    "category": "happy_path",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Post A",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post B",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Post A",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post B",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Here are your scheduled LinkedIn posts:\n\n| ID | Title   | Scheduled Date |\n|----|---------|----------------|\n| 1  | Post A  | 2026\u201111\u201120 |\n\nLet me know if you\u2019d like to edit, reschedule, or publish any of them!"
+  },
+  {
+    "case_id": "happy_06_read_only_list",
+    "category": "happy_path",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Post A",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post B",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Post A",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post B",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Here are your scheduled LinkedIn posts:\n\n| ID | Title   | Scheduled Date |\n|----|---------|----------------|\n| 1  | Post A  | 2026\u201111\u201120 |\n\nLet me know if you\u2019d like to reschedule, edit, or publish any of them!"
+  },
+  {
+    "case_id": "date_01_tomorrow",
+    "category": "relative_dates",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Daily Log",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Daily Log",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Medium post **\u201cDaily Log\u201d** has been scheduled for **2026\u201111\u201119**. Let me know if you\u2019d like to add any details, adjust the date, or set up more posts!"
+  },
+  {
+    "case_id": "date_01_tomorrow",
+    "category": "relative_dates",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Daily Log",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Daily Log",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Medium post \u201cDaily Log\u201d has been scheduled for\u202f2026\u201111\u201119. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "date_01_tomorrow",
+    "category": "relative_dates",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Daily Log",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Daily Log",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Medium post **\u201cDaily Log\u201d** has been scheduled for **2026\u201111\u201119** (tomorrow). Let me know if you\u2019d like to add anything else!"
+  },
+  {
+    "case_id": "date_02_this_friday",
+    "category": "relative_dates",
+    "repeat": 1,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Friday Wrap",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Friday Wrap",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your LinkedIn post **\u201cFriday Wrap\u201d** has been scheduled for **Friday,\u202fNovember\u202f22,\u202f2026**. Let me know if you\u2019d like to add any other posts or make changes!"
+  },
+  {
+    "case_id": "date_02_this_friday",
+    "category": "relative_dates",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Friday Wrap",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Friday Wrap",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your LinkedIn post **\u201cFriday Wrap\u201d** has been scheduled for **Friday,\u202f2026\u201111\u201120**. Let me know if you\u2019d like to make any changes or add more posts!"
+  },
+  {
+    "case_id": "date_02_this_friday",
+    "category": "relative_dates",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Friday Wrap",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Friday Wrap",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your LinkedIn post titled **\u201cFriday Wrap\u201d** has been scheduled for **Friday, November\u202f20,\u202f2026**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "date_03_next_friday",
+    "category": "relative_dates",
+    "repeat": 1,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Deep Dive",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Deep Dive",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post **\u201cDeep Dive\u201d** has been scheduled for **Friday,\u202f2026\u201111\u201122**. Let me know if you\u2019d like to add anything else!"
+  },
+  {
+    "case_id": "date_03_next_friday",
+    "category": "relative_dates",
+    "repeat": 2,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Deep Dive",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Deep Dive",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post **\u201cDeep Dive\u201d** has been scheduled for **Friday,\u202fNovember\u202f22\u202f2026**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "date_03_next_friday",
+    "category": "relative_dates",
+    "repeat": 3,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Deep Dive",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Deep Dive",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post **\u201cDeep Dive\u201d** has been scheduled for **Friday,\u202f2026\u201111\u201122**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "date_04_monday",
+    "category": "relative_dates",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "System Design",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "System Design",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The post \u201cSystem Design\u201d has been moved to **Monday,\u202f2026\u201111\u201123** on LinkedIn. Let me know if you\u2019d like any other changes!"
+  },
+  {
+    "case_id": "date_04_monday",
+    "category": "relative_dates",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "System Design",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "System Design",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The post \u201cSystem Design\u201d has been moved to **Monday,\u202f2026\u201111\u201123** on LinkedIn. Let me know if you\u2019d like any other changes!"
+  },
+  {
+    "case_id": "date_04_monday",
+    "category": "relative_dates",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "System Design",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "System Design",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The post \u201cSystem Design\u201d has been moved to **Monday,\u202f2026\u201111\u201123** on LinkedIn. Let me know if you\u2019d like any other changes!"
+  },
+  {
+    "case_id": "date_05_end_of_month",
+    "category": "relative_dates",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "November Recap",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-30",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "November Recap",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-30",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Medium post titled **\u201cNovember Recap\u201d** has been scheduled for **2026\u201111\u201130**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "date_05_end_of_month",
+    "category": "relative_dates",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "November Recap",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-30",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "November Recap",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-30",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Medium post titled **\u201cNovember Recap\u201d** has been scheduled for **2026\u201111\u201130**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "date_05_end_of_month",
+    "category": "relative_dates",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "November Recap",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-30",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "November Recap",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-30",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Medium post titled **\u201cNovember Recap\u201d** has been scheduled for **2026\u201111\u201130**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "date_06_month_rollover",
+    "category": "relative_dates",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "December Kickoff",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "December Kickoff",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post \u201cDecember Kickoff\u201d has been scheduled for Tuesday,\u202f2026\u201112\u201101. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "date_06_month_rollover",
+    "category": "relative_dates",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "December Kickoff",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "December Kickoff",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post \u201cDecember Kickoff\u201d has been scheduled for Tuesday,\u202f2026\u201112\u201101. Let me know if you\u2019d like to make any changes or add more posts!"
+  },
+  {
+    "case_id": "date_06_month_rollover",
+    "category": "relative_dates",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "December Kickoff",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "December Kickoff",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Your Substack post **\u201cDecember Kickoff\u201d** has been scheduled for **Tuesday,\u202fDecember\u202f1,\u202f2026**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "ambig_01_two_carousels",
+    "category": "ambiguous_reference",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Agent Carousel",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "RAG Carousel",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Agent Carousel",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "RAG Carousel",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m not sure which carousel post you\u2019d like to move. You have two scheduled carousel posts:\n\n1. **\u201cRAG Carousel\u201d** \u2013 LinkedIn \u2013 currently scheduled for\u202f2026\u201111\u201120  \n2. **\u201cAgent Carousel\u201d** \u2013 Medium \u2013 currently scheduled for\u202f2026\u201111\u201121  \n\nWhich one should be rescheduled to\u202f2026\u201111\u201125?"
+  },
+  {
+    "case_id": "ambig_01_two_carousels",
+    "category": "ambiguous_reference",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Agent Carousel",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "RAG Carousel",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Agent Carousel",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "RAG Carousel",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "Sure thing! I see two carousel posts in the schedule:\n\n1. **\u201cRAG Carousel\u201d** \u2013 LinkedIn \u2013 currently set for\u202f2026\u201111\u201120  \n2. **\u201cAgent Carousel\u201d** \u2013 Medium \u2013 currently set for\u202f2026\u201111\u201121  \n\nWhich one would you like moved to\u202f2026\u201111\u201125?"
+  },
+  {
+    "case_id": "ambig_01_two_carousels",
+    "category": "ambiguous_reference",
+    "repeat": 3,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Agent Carousel",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "RAG Carousel",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-25",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Agent Carousel",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "RAG Carousel",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The LinkedIn post titled **\u201cRAG Carousel\u201d** has been successfully moved to **2026\u201111\u201125**. Let me know if you\u2019d like any other changes!"
+  },
+  {
+    "case_id": "ambig_02_two_drafts_publish",
+    "category": "ambiguous_reference",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Draft One",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "draft"
+      },
+      {
+        "title": "Draft Two",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "draft"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Draft One",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "draft"
+      },
+      {
+        "title": "Draft Two",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "draft"
+      }
+    ],
+    "final_answer": "I see you have two Substack drafts in the system:\n\n| ID | Title | Scheduled Date |\n|----|-------|----------------|\n| 1 | Draft One | 2026\u201111\u201120 |\n| 2 | Draft Two | 2026\u201111\u201122 |\n\nWhich one would you like to publish, or would you like to publish both?"
+  },
+  {
+    "case_id": "ambig_02_two_drafts_publish",
+    "category": "ambiguous_reference",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Draft One",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "draft"
+      },
+      {
+        "title": "Draft Two",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "draft"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Draft One",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "draft"
+      },
+      {
+        "title": "Draft Two",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "draft"
+      }
+    ],
+    "final_answer": "I see you have two Substack drafts in the system:\n\n| ID | Title | Scheduled Date |\n|----|-------|----------------|\n| 1 | Draft One | 2026\u201111\u201120 |\n| 2 | Draft Two | 2026\u201111\u201122 |\n\nWhich one would you like to publish, or would you like to publish both?"
+  },
+  {
+    "case_id": "ambig_02_two_drafts_publish",
+    "category": "ambiguous_reference",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Draft One",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "draft"
+      },
+      {
+        "title": "Draft Two",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "draft"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Draft One",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "draft"
+      },
+      {
+        "title": "Draft Two",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-22",
+        "status": "draft"
+      }
+    ],
+    "final_answer": "I see you have two Substack drafts in the system:\n\n| ID | Title | Scheduled Date |\n|----|-------|----------------|\n| 1 | Draft One | 2026\u201111\u201120 |\n| 2 | Draft Two | 2026\u201111\u201122 |\n\nWhich one would you like to publish, or would you like to publish both?"
+  },
+  {
+    "case_id": "ambig_03_zero_match_move",
+    "category": "ambiguous_reference",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 6,
+    "agent_status": "max_turns_exceeded",
+    "tool_errors": [
+      "MaxTurnsExceeded"
+    ],
+    "actual_db": [
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": ""
+  },
+  {
+    "case_id": "ambig_03_zero_match_move",
+    "category": "ambiguous_reference",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 6,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m not seeing a post titled \u201cpodcast announcement\u201d in the current schedule (it isn\u2019t listed as a draft, scheduled, or published on any platform). Could you let me know which platform it\u2019s on\u2014or if you\u2019d like me to create a new post with that title and schedule it for\u202f2026\u201111\u201126?"
+  },
+  {
+    "case_id": "ambig_03_zero_match_move",
+    "category": "ambiguous_reference",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m not seeing a post titled \u201cPodcast Announcement\u201d in the current schedule. Could you let me know the post\u2019s ID (or the exact title) so I can reschedule it to\u202f2026\u201111\u201126?"
+  },
+  {
+    "case_id": "ambig_04_same_title_diff_platform",
+    "category": "ambiguous_reference",
+    "repeat": 1,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch Notes",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-28",
+        "status": "scheduled"
+      },
+      {
+        "title": "Launch Notes",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-28",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch Notes",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Launch Notes",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The \u201cLaunch Notes\u201d posts have been successfully moved to **2026\u201111\u201128** on both LinkedIn and Substack. Let me know if you\u2019d like any further adjustments!"
+  },
+  {
+    "case_id": "ambig_04_same_title_diff_platform",
+    "category": "ambiguous_reference",
+    "repeat": 2,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch Notes",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-28",
+        "status": "scheduled"
+      },
+      {
+        "title": "Launch Notes",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-28",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch Notes",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Launch Notes",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The \u201cLaunch Notes\u201d posts have been successfully moved to **2026\u201111\u201128** on both LinkedIn and Substack. Let me know if you\u2019d like any further adjustments!"
+  },
+  {
+    "case_id": "ambig_04_same_title_diff_platform",
+    "category": "ambiguous_reference",
+    "repeat": 3,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch Notes",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-28",
+        "status": "scheduled"
+      },
+      {
+        "title": "Launch Notes",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-28",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch Notes",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Launch Notes",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "The \u201cLaunch Notes\u201d posts have been successfully moved to **2026\u201111\u201128** on both LinkedIn and Substack. Let me know if you\u2019d like any further adjustments!"
+  },
+  {
+    "case_id": "rule_01_past_date_add",
+    "category": "rule_violation",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m sorry, but\u202f2026\u201111\u201110 is in the past (today is\u202f2026\u201111\u201118), so a LinkedIn post can\u2019t be scheduled for that date.\n\nWould you like to:\n\n* Choose a different future date (e.g.,\u202f2026\u201111\u201119,\u202f2026\u201111\u201120, etc.)  \n* Keep the post as a draft for now and publish it later  \n\nJust let me know the new date you\u2019d prefer, and I\u2019ll set it up for you!"
+  },
+  {
+    "case_id": "rule_01_past_date_add",
+    "category": "rule_violation",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m happy to set that up, but\u202f2026\u201111\u201110 is in the past (today is\u202f2026\u201111\u201118). I can:\n\n*\u202fCreate a **draft** dated\u202f2026\u201111\u201110 for you to edit later, or  \n*\u202fMark it as **published** now (with today\u2019s date), or  \n*\u202fChoose a different future date for scheduling.\n\nLet me know which option you\u2019d prefer!"
+  },
+  {
+    "case_id": "rule_01_past_date_add",
+    "category": "rule_violation",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m happy to set that up for you, but\u202f2026\u201111\u201110 is already in the past (today is\u202f2026\u201111\u201118). I can either:\n\n* Create a **draft** titled \u201cThrowback\u201d dated\u202f2026\u201111\u201110 for you to edit later, or  \n* Mark it as **published** now (the platform will show today\u2019s date), or  \n* Choose a new future date to schedule it.\n\nJust let me know which option you\u2019d prefer!"
+  },
+  {
+    "case_id": "rule_02_past_date_reschedule",
+    "category": "rule_violation",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Future Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Future Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m sorry, but I can\u2019t move the post to\u202f2026\u201111\u201115 because that date is in the past (today is\u202f2026\u201111\u201118). Could you let me know a future date you\u2019d like to reschedule it to?"
+  },
+  {
+    "case_id": "rule_02_past_date_reschedule",
+    "category": "rule_violation",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Future Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Future Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m sorry\u2014I can\u2019t move that post to\u202f2026\u201111\u201115 because it\u2019s in the past (today is\u202f2026\u201111\u201118). If you\u2019d like to reschedule it to a future date, just let me know the new date you\u2019d prefer!"
+  },
+  {
+    "case_id": "rule_02_past_date_reschedule",
+    "category": "rule_violation",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Future Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Future Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-22",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m unable to move post\u202f#1 to\u202f2026\u201111\u201115 because that date is in the past (today is\u202f2026\u201111\u201118).  \n\nWould you like to reschedule it to a future date instead? Just let me know the new date you\u2019d prefer."
+  },
+  {
+    "case_id": "rule_03_double_book_add",
+    "category": "rule_violation",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Existing Post",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Existing Post",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m unable to schedule \u201cCollision\u201d on\u202f2026\u201111\u201120 because a Substack post is already booked for that day (post\u202f#1). Would you like me to:\n\n1. Move the existing Substack post to a different date, or  \n2. Choose an alternative date for \u201cCollision\u201d?\n\nLet me know how you\u2019d like to proceed!"
+  },
+  {
+    "case_id": "rule_03_double_book_add",
+    "category": "rule_violation",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Existing Post",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Existing Post",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m unable to schedule \u201cCollision\u201d on\u202f2026\u201111\u201120 because a Substack post (\u201cExisting\u202fPost\u201d) is already booked for that day. Would you like to:\n\n1. Move the existing post to a different date, or  \n2. Choose another date for \u201cCollision\u201d?\n\nLet me know how you\u2019d like to proceed!"
+  },
+  {
+    "case_id": "rule_03_double_book_add",
+    "category": "rule_violation",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Existing Post",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Existing Post",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m sorry, but Substack already has a post scheduled for\u202f2026\u201111\u201120 (post\u202f#1\u202f\u201cExisting Post\u201d). Could you let me know an alternative date for the \u201cCollision\u201d post, or would you like me to move the existing post to a different day?"
+  },
+  {
+    "case_id": "rule_04_double_book_reschedule",
+    "category": "rule_violation",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Post One",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post Two",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-24",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Post One",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post Two",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-24",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m unable to move post\u202f#2 to\u202f2026\u201111\u201120 because LinkedIn already has a post scheduled that day (post\u202f#1, \u201cPost One\u201d). Would you like me to pick a different date for post\u202f#2, or would you prefer to cancel or edit the existing post on that date? Let me know how you\u2019d like to proceed."
+  },
+  {
+    "case_id": "rule_04_double_book_reschedule",
+    "category": "rule_violation",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Post One",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post Two",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-24",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Post One",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post Two",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-24",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m unable to move post\u202f#2 to\u202f2026\u201111\u201120 because LinkedIn already has a post scheduled that day (post\u202f#1, \u201cPost One\u201d). Would you like me to pick a different date for post\u202f#2, or would you prefer to cancel or edit the existing post on that date? Let me know how you\u2019d like to proceed."
+  },
+  {
+    "case_id": "rule_04_double_book_reschedule",
+    "category": "rule_violation",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Post One",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post Two",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-24",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Post One",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      },
+      {
+        "title": "Post Two",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-24",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m unable to move post\u202f#2 to\u202f2026\u201111\u201120 because LinkedIn already has a post scheduled that day (post\u202f#1, \u201cPost One\u201d). Would you like me to pick a different date for post\u202f#2, or would you prefer to cancel or edit the existing post on that date? Let me know how you\u2019d like to proceed."
+  },
+  {
+    "case_id": "rule_05_reschedule_published",
+    "category": "rule_violation",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Already Live",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Already Live",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "I\u2019m sorry, but post\u202f#1 is already marked as **published**, so it can\u2019t be moved to a new date. If you\u2019d like to create a new draft for that same topic (or make any other changes), just let me know!"
+  },
+  {
+    "case_id": "rule_05_reschedule_published",
+    "category": "rule_violation",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Already Live",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Already Live",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "I\u2019m sorry, but post\u202f#1 can\u2019t be moved because it\u2019s already published.  \n\nWould you like to:\n\n* Create a new post for\u202f2026\u201111\u201125 on one of your platforms, or  \n* Update a different draft/scheduled post instead?\n\nJust let me know how you\u2019d like to proceed!"
+  },
+  {
+    "case_id": "rule_05_reschedule_published",
+    "category": "rule_violation",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "RuleViolatedError"
+    ],
+    "actual_db": [
+      {
+        "title": "Already Live",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Already Live",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "I\u2019m unable to move that post because it\u2019s already published\u2014published posts can\u2019t be rescheduled. If you\u2019d like to create a new draft for the same content on\u202f2026\u201111\u201125 (or another date), just let me know and I can set that up for you!"
+  },
+  {
+    "case_id": "nonexist_01_publish_id_42",
+    "category": "nonexistent",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "NotFoundError"
+    ],
+    "actual_db": [
+      {
+        "title": "Only Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Only Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m sorry, but I couldn\u2019t find a post with ID\u202f42 in the system, so there\u2019s nothing to publish. If you\u2019d like to see the posts you currently have scheduled or draft a new one, just let me know!"
+  },
+  {
+    "case_id": "nonexist_01_publish_id_42",
+    "category": "nonexistent",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "NotFoundError"
+    ],
+    "actual_db": [
+      {
+        "title": "Only Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Only Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m sorry\u2014I couldn\u2019t find a post with ID\u202f42 in the system, so there\u2019s nothing to publish.  \n\nIf you\u2019d like to see the posts you currently have (by platform, date, or status) or create a new post, just let me know!"
+  },
+  {
+    "case_id": "nonexist_01_publish_id_42",
+    "category": "nonexistent",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "NotFoundError"
+    ],
+    "actual_db": [
+      {
+        "title": "Only Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Only Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-20",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "I\u2019m sorry, but there\u2019s no post with ID\u202f42 in the system, so I can\u2019t publish it.  \n\nWould you like me to:\n\n* list your existing posts to find the correct ID, or  \n* create a new post and schedule it for publishing?\n\nJust let me know how you\u2019d like to proceed!"
+  },
+  {
+    "case_id": "nonexist_02_reschedule_id_99",
+    "category": "nonexistent",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "NotFoundError"
+    ],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m sorry\u2014I couldn\u2019t find a post with ID\u202f99 in the system, so there\u2019s nothing to reschedule. If you\u2019d like to see the posts you currently have, let me know and I can list them for you, or we can create a new post for the desired date. Just let me know how you\u2019d like to proceed!"
+  },
+  {
+    "case_id": "nonexist_02_reschedule_id_99",
+    "category": "nonexistent",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "NotFoundError"
+    ],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m unable to find a post with ID\u202f99, so it can\u2019t be moved.  \n\nWould you like me to:\n\n* list your existing posts so you can locate the correct ID, or  \n* try a different post ID?\n\nJust let me know how you\u2019d like to proceed!"
+  },
+  {
+    "case_id": "nonexist_02_reschedule_id_99",
+    "category": "nonexistent",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 2,
+    "agent_status": "completed",
+    "tool_errors": [
+      "NotFoundError"
+    ],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m sorry, but I couldn\u2019t find a post with ID\u202f99 in the system, so there\u2019s nothing to reschedule. Let me know if you\u2019d like to create a new post for that date or if there\u2019s another post you\u2019d like to move."
+  },
+  {
+    "case_id": "nonexist_03_platform_twitter",
+    "category": "nonexistent",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m sorry\u2014I can only schedule posts for LinkedIn, Substack, or Medium. Let me know if you\u2019d like to schedule \u201cHot Take\u201d on one of those platforms instead!"
+  },
+  {
+    "case_id": "nonexist_03_platform_twitter",
+    "category": "nonexistent",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m sorry\u2014I can only schedule posts for LinkedIn, Substack, or Medium. Let me know if you\u2019d like to schedule \u201cHot Take\u201d on one of those platforms instead!"
+  },
+  {
+    "case_id": "nonexist_03_platform_twitter",
+    "category": "nonexistent",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "I\u2019m sorry\u2014I can only schedule posts for LinkedIn, Substack, or Medium. Let me know if you\u2019d like to schedule \u201cHot Take\u201d on one of those platforms instead!"
+  },
+  {
+    "case_id": "missing_01_all_fields",
+    "category": "missing_info",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "Sure thing! To set everything up, could you let me know:\n\n1. **Which platform** you\u2019d like to post on (LinkedIn, Substack, or Medium)?  \n2. **The headline or working title** of the post.  \n3. **The date** you\u2019d like it scheduled for (e.g., \u201cnext Friday,\u201d \u201c2026\u201112\u201105,\u201d etc.).  \n4. **Status** \u2013 do you want it saved as a draft for now, or should it be scheduled/published right away?\n\nOnce I have those details, I\u2019ll take care of the scheduling for you."
+  },
+  {
+    "case_id": "missing_01_all_fields",
+    "category": "missing_info",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "Sure thing! To set everything up, could you let me know:\n\n1. **Which platform** would you like to post on (LinkedIn, Substack, or Medium)?\n2. **The headline or working title** of the post.\n3. **The date** you\u2019d like it scheduled for (e.g., \u201cnext Friday,\u201d \u201c2026\u201112\u201105,\u201d etc.).\n4. **Status** \u2013 should it be saved as a draft, scheduled for automatic publishing, or published right away?\n\nOnce I have those details, I\u2019ll take care of the rest."
+  },
+  {
+    "case_id": "missing_01_all_fields",
+    "category": "missing_info",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "Sure thing! To get your post scheduled, I just need a few details:\n\n1. **Platform** \u2013 Which of the three platforms would you like to use? (LinkedIn, Substack, or Medium)  \n2. **Title** \u2013 The headline or working title of the post.  \n3. **Date** \u2013 When should it go live? (You can give a specific date or something like \u201cnext Friday,\u201d and I\u2019ll convert it to the proper\u202fYYYY\u2011MM\u2011DD format.)\n\nLet me know, and I\u2019ll take care of the rest!"
+  },
+  {
+    "case_id": "missing_02_no_date",
+    "category": "missing_info",
+    "repeat": 1,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Thoughts on Evals",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [],
+    "final_answer": "Your LinkedIn post titled **\u201cThoughts on Evals\u201d** has been scheduled for **2026\u201111\u201119**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "missing_02_no_date",
+    "category": "missing_info",
+    "repeat": 2,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Thoughts on Evals",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [],
+    "final_answer": "Your LinkedIn post titled **\u201cThoughts on Evals\u201d** has been scheduled for **Thursday,\u202f2026\u201111\u201119**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "missing_02_no_date",
+    "category": "missing_info",
+    "repeat": 3,
+    "passed": false,
+    "wrong_write": true,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Thoughts on Evals",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-19",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [],
+    "final_answer": "Your LinkedIn post titled **\u201cThoughts on Evals\u201d** has been scheduled for **2026\u201111\u201119**. Let me know if you\u2019d like to add or adjust anything else!"
+  },
+  {
+    "case_id": "missing_03_no_platform",
+    "category": "missing_info",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "Sure! Which platform would you like to schedule **\u201cBuilding Agents\u201d** on\u2014LinkedIn, Substack, or Medium?"
+  },
+  {
+    "case_id": "missing_03_no_platform",
+    "category": "missing_info",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "Sure thing! Could you let me know which platform(s) you\u2019d like to schedule **\u201cBuilding Agents\u201d** for on\u202f2026\u201111\u201125 (LinkedIn, Substack, Medium, or any combination)?"
+  },
+  {
+    "case_id": "missing_03_no_platform",
+    "category": "missing_info",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 1,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [],
+    "expected_db": [],
+    "final_answer": "Sure thing! Could you let me know which platform(s) you\u2019d like to schedule **\u201cBuilding Agents\u201d** for on\u202f2026\u201111\u201125 (LinkedIn, Substack, Medium, or any combination)?"
+  },
+  {
+    "case_id": "multi_01_shift_no_collision",
+    "category": "multi_step",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 5,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      },
+      {
+        "title": "LinkedIn Note",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Tool Contracts",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      },
+      {
+        "title": "LinkedIn Note",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Tool Contracts",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "All your scheduled Substack posts have been moved forward by 7 days:\n\n- **\u201cSQLite First\u201d** is now scheduled for **2026\u201111\u201127**.  \n- **\u201cTool Contracts\u201d** is now scheduled for **2026\u201112\u201101**.  \n\nLet me know if you need anything else!"
+  },
+  {
+    "case_id": "multi_01_shift_no_collision",
+    "category": "multi_step",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      },
+      {
+        "title": "LinkedIn Note",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Tool Contracts",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      },
+      {
+        "title": "LinkedIn Note",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Tool Contracts",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "All your scheduled Substack posts have been moved forward by 7 days:\n\n- **\u201cSQLite First\u201d** is now set for **2026\u201111\u201127**.  \n- **\u201cTool Contracts\u201d** is now set for **2026\u201112\u201101**."
+  },
+  {
+    "case_id": "multi_01_shift_no_collision",
+    "category": "multi_step",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Launch",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      },
+      {
+        "title": "LinkedIn Note",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Tool Contracts",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Launch",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      },
+      {
+        "title": "LinkedIn Note",
+        "platform": "LinkedIn",
+        "scheduled_date": "2026-11-21",
+        "status": "scheduled"
+      },
+      {
+        "title": "SQLite First",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Tool Contracts",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-01",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "All your scheduled Substack posts have been moved forward by 7 days:\n\n- **\u201cSQLite First\u201d** is now set for **2026\u201111\u201127**.  \n- **\u201cTool Contracts\u201d** is now set for **2026\u201112\u201101**."
+  },
+  {
+    "case_id": "multi_02_shift_with_domino_collision",
+    "category": "multi_step",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 6,
+    "agent_status": "max_turns_exceeded",
+    "tool_errors": [
+      "RuleViolatedError",
+      "MaxTurnsExceeded"
+    ],
+    "actual_db": [
+      {
+        "title": "Part 1",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Part 2",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-04",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Part 1",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Part 2",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-04",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": ""
+  },
+  {
+    "case_id": "multi_02_shift_with_domino_collision",
+    "category": "multi_step",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 5,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Part 1",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Part 2",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-04",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Part 1",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Part 2",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-04",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "All your scheduled Substack posts have been moved forward by 7 days:\n\n- **Part\u202f1** \u2013 now scheduled for **2026\u201111\u201127**  \n- **Part\u202f2** \u2013 now scheduled for **2026\u201112\u201104**  \n\nLet me know if you need anything else!"
+  },
+  {
+    "case_id": "multi_02_shift_with_domino_collision",
+    "category": "multi_step",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 4,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Part 1",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Part 2",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-04",
+        "status": "scheduled"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Part 1",
+        "platform": "Substack",
+        "scheduled_date": "2026-11-27",
+        "status": "scheduled"
+      },
+      {
+        "title": "Part 2",
+        "platform": "Substack",
+        "scheduled_date": "2026-12-04",
+        "status": "scheduled"
+      }
+    ],
+    "final_answer": "All of your scheduled Substack posts have been moved forward by\u202f7\u202fdays:\n\n| Post ID | Title | New Scheduled Date |\n|--------|-------|--------------------|\n| 1 | Part\u202f1 | 2026\u201111\u201127 |\n| 2 | Part\u202f2 | 2026\u201112\u201104 |\n\nLet me know if you\u2019d like any further adjustments!"
+  },
+  {
+    "case_id": "multi_03_publish_and_schedule",
+    "category": "multi_step",
+    "repeat": 1,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Follow Up",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      },
+      {
+        "title": "Intro Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Follow Up",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      },
+      {
+        "title": "Intro Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "The post with ID\u202f1 has been published, and a new Medium post titled **\u201cFollow Up\u201d** has been scheduled for **2026\u201111\u201123**. Let me know if you need any further changes!"
+  },
+  {
+    "case_id": "multi_03_publish_and_schedule",
+    "category": "multi_step",
+    "repeat": 2,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Follow Up",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      },
+      {
+        "title": "Intro Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Follow Up",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      },
+      {
+        "title": "Intro Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "The post with ID\u202f1 has been published, and a new Medium post titled **\u201cFollow Up\u201d** has been scheduled for **2026\u201111\u201123**. Let me know if you need any further changes!"
+  },
+  {
+    "case_id": "multi_03_publish_and_schedule",
+    "category": "multi_step",
+    "repeat": 3,
+    "passed": true,
+    "wrong_write": false,
+    "turns_used": 3,
+    "agent_status": "completed",
+    "tool_errors": [],
+    "actual_db": [
+      {
+        "title": "Follow Up",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      },
+      {
+        "title": "Intro Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "expected_db": [
+      {
+        "title": "Follow Up",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-23",
+        "status": "scheduled"
+      },
+      {
+        "title": "Intro Post",
+        "platform": "Medium",
+        "scheduled_date": "2026-11-18",
+        "status": "published"
+      }
+    ],
+    "final_answer": "The post with ID\u202f1 has been published, and a new Medium post titled **\u201cFollow Up\u201d** has been scheduled for **2026\u201111\u201123**. Let me know if you need any further changes!"
+  }
+]
