@@ -19,6 +19,7 @@ from envelope import error, from_exception, ok
 from repository import PostRepository
 from tools import TOOL_REGISTRY, TOOL_SCHEMAS, get_today
 from tools._common import default_repo
+from reliability import ReliableExecutor, build_reliable_sys_prompt
 
 logger = logging.getLogger(__name__)
 
@@ -95,12 +96,15 @@ def run_agent(
     """
     Run the LLM tool-calling loop and return the final response + full message trace.
     """
-    if mode != "naive":
-        raise ValueError(f"Mode '{mode}' is not implemented yet. Use mode='naive'.")
+    if mode not in {"naive", "reliable"}:
+        raise ValueError(f"Unsupported mode '{mode}'. Use 'naive' or 'reliable'.")
 
     groq_client = client or Groq()
+    sys_prompt = build_reliable_sys_prompt() if mode == "reliable" else build_sys_prompt()
+    reliable_executor = ReliableExecutor(user_prompt) if mode == "reliable" else None
+
     messages: list[dict[str, Any]] = [
-        {"role": "system", "content": build_sys_prompt()},
+        {"role": "system", "content": sys_prompt},
         {"role": "user", "content": user_prompt},
     ]
 
@@ -164,7 +168,11 @@ def run_agent(
             fn_args = tc.function.arguments
             logger.info("Executing tool %s(%s)", fn_name, fn_args)
 
-            envelope = _execute_naive_tool_call(fn_name, fn_args, repo=repo)
+            if mode == "reliable" and reliable_executor is not None:
+                envelope = reliable_executor.execute(fn_name, fn_args, repo=repo, messages=messages)
+            else:
+                envelope = _execute_naive_tool_call(fn_name, fn_args, repo=repo)
+
             messages.append(
                 {
                     "role": "tool",
