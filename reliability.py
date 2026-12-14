@@ -183,6 +183,7 @@ class ReliableExecutor:
         raw_args: str,
         repo: PostRepository,
         messages: list[dict[str, Any]],
+        fault_injector: Any = None,
     ) -> dict[str, Any]:
         call_sig = (tool_name, raw_args or "{}")
         if self._failure_counts.get(call_sig, 0) >= MAX_IDENTICAL_FAILURES:
@@ -202,6 +203,9 @@ class ReliableExecutor:
                 message=f"Tool '{tool_name}' does not exist.",
                 retryable=False,
             )
+
+        if fault_injector is not None:
+            tool_fn = fault_injector.wrap(tool_name, tool_fn)
 
         try:
             args = json.loads(raw_args) if raw_args else {}

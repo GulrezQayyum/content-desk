@@ -44,6 +44,7 @@ def _execute_naive_tool_call(
     tool_name: str,
     raw_args: str,
     repo: PostRepository,
+    fault_injector: Any = None,
 ) -> dict[str, Any]:
     """Single-attempt execution returning a standardized envelope."""
     tool_fn = TOOL_REGISTRY.get(tool_name)
@@ -53,6 +54,9 @@ def _execute_naive_tool_call(
             message=f"Tool '{tool_name}' does not exist.",
             retryable=False,
         )
+
+    if fault_injector is not None:
+        tool_fn = fault_injector.wrap(tool_name, tool_fn)
 
     try:
         args = json.loads(raw_args) if raw_args else {}
@@ -92,6 +96,7 @@ def run_agent(
     temperature: float = 0.1,
     repo: PostRepository = default_repo,
     client: Groq | None = None,
+    fault_injector: Any = None,
 ) -> dict[str, Any]:
     """
     Run the LLM tool-calling loop and return the final response + full message trace.
