@@ -174,9 +174,13 @@ def run_agent(
             logger.info("Executing tool %s(%s)", fn_name, fn_args)
 
             if mode == "reliable" and reliable_executor is not None:
-                envelope = reliable_executor.execute(fn_name, fn_args, repo=repo, messages=messages)
+                envelope = reliable_executor.execute(
+                    fn_name, fn_args, repo=repo, messages=messages, fault_injector=fault_injector
+                )
             else:
-                envelope = _execute_naive_tool_call(fn_name, fn_args, repo=repo)
+                envelope = _execute_naive_tool_call(
+                    fn_name, fn_args, repo=repo, fault_injector=fault_injector
+                )
 
             messages.append(
                 {
