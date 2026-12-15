@@ -1,29 +1,16 @@
-# Python bytecode & caches
+# Python
 __pycache__/
 *.py[cod]
 *$py.class
-.pytest_cache/
-
-# Virtual environments
 .venv/
 venv/
-env/
+.pytest_cache/
 
-# SQLite databases (local & test state)
+# Environment & Secrets
+.env
+
+# SQLite databases & temporary eval/probe artifacts
 *.db
 *.db-journal
 *.db-wal
 *.db-shm
-
-# Environment variables & API keys
-.env
-.env.*
-
-# Runtime trace logs (keep folder tracked, ignore generated logs)
-traces/*
-!traces/.gitkeep
-
-# OS & editor files
-.DS_Store
-.vscode/
-.idea/
